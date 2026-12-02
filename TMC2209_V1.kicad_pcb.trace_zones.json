@@ -1,0 +1,1202 @@
+{
+  "version": 1,
+  "zones": {
+    "28027d75": {
+      "zone_id": "28027d75",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.3",
+        "U1.24"
+      ],
+      "shape_mode": "corridor",
+      "routing_style": "45deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.35,
+      "clearance_mm": 0.25,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          107.602345
+        ],
+        [
+          57.7,
+          108.5
+        ],
+        [
+          59.3,
+          108.6
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:28027d75:A-:U2.3,U1.24"
+    },
+    "d7f6847b": {
+      "zone_id": "d7f6847b",
+      "net_name": "A+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.21",
+        "U2.4"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          60.288984,
+          106.51
+        ],
+        [
+          55.31019,
+          105.06234
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:d7f6847b:A+:U1.21,U2.4"
+    },
+    "7739e0b2": {
+      "zone_id": "7739e0b2",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.3",
+        "U1.24"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          107.602345
+        ],
+        [
+          59.290254,
+          108.509746
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:7739e0b2:A-:U2.3,U1.24"
+    },
+    "45e8de17": {
+      "zone_id": "45e8de17",
+      "net_name": "B+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.2",
+        "U1.26"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          110.142351
+        ],
+        [
+          59.290254,
+          109.510508
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:45e8de17:B+:U2.2,U1.26"
+    },
+    "797c3c65": {
+      "zone_id": "797c3c65",
+      "net_name": "B-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.1",
+        "U1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.310444,
+          112.682356
+        ],
+        [
+          60.288984,
+          111.51
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:797c3c65:B-:U2.1,U1.1"
+    },
+    "1a68988e": {
+      "zone_id": "1a68988e",
+      "net_name": "A+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.4",
+        "U1.21"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          105.06234
+        ],
+        [
+          60.288984,
+          106.51
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:1a68988e:A+:U2.4,U1.21"
+    },
+    "77e1418c": {
+      "zone_id": "77e1418c",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.3",
+        "U1.24"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          107.602345
+        ],
+        [
+          59.290254,
+          108.509746
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:77e1418c:A-:U2.3,U1.24"
+    },
+    "e759e7f3": {
+      "zone_id": "e759e7f3",
+      "net_name": "B+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.2",
+        "U1.26"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          110.142351
+        ],
+        [
+          59.290254,
+          109.510508
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:e759e7f3:B+:U2.2,U1.26"
+    },
+    "e1cc7f9e": {
+      "zone_id": "e1cc7f9e",
+      "net_name": "B-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.1",
+        "U2.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.310444,
+          112.682356
+        ],
+        [
+          55.31019,
+          110.142351
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:e1cc7f9e:B-:U2.1,U2.2"
+    },
+    "31977a28": {
+      "zone_id": "31977a28",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.29",
+        "U1.18"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          61.790127,
+          109.010127
+        ],
+        [
+          61.790127,
+          106.51
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:31977a28:GND:U1.29,U1.18"
+    },
+    "d0da5978": {
+      "zone_id": "d0da5978",
+      "net_name": "CPO",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.4",
+        "C5.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          61.790127,
+          111.51
+        ],
+        [
+          118.517219,
+          98.248809
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:d0da5978:CPO:U1.4,C5.1"
+    },
+    "098cbb61": {
+      "zone_id": "098cbb61",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.13",
+        "U1.29"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          64.290254,
+          108.009365
+        ],
+        [
+          61.790127,
+          109.010127
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:098cbb61:GND:U1.13,U1.29"
+    },
+    "7b03d4f7": {
+      "zone_id": "7b03d4f7",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.3",
+        "U1.29"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          61.289746,
+          111.51
+        ],
+        [
+          61.790127,
+          109.010127
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:7b03d4f7:GND:U1.3,U1.29"
+    },
+    "f12a917e": {
+      "zone_id": "f12a917e",
+      "net_name": "VM",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.28",
+        "U1.22"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          59.290254,
+          110.51127
+        ],
+        [
+          59.290254,
+          107.508984
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:f12a917e:VM:U1.28,U1.22"
+    },
+    "2af2ca77": {
+      "zone_id": "2af2ca77",
+      "net_name": "+3.3V",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.15",
+        "C12.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          63.29127,
+          106.51
+        ],
+        [
+          107.216891,
+          93.930245
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:2af2ca77:+3.3V:U1.15,C12.1"
+    },
+    "e7649061": {
+      "zone_id": "e7649061",
+      "net_name": "UART",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.14",
+        "R1.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          64.290254,
+          107.508984
+        ],
+        [
+          135.496116,
+          91.505296
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:e7649061:UART:U1.14,R1.2"
+    },
+    "f79fdf05": {
+      "zone_id": "f79fdf05",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.13",
+        "U1.29"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          64.290254,
+          108.009365
+        ],
+        [
+          61.790127,
+          109.010127
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:f79fdf05:GND:U1.13,U1.29"
+    },
+    "9bf0969d": {
+      "zone_id": "9bf0969d",
+      "net_name": "5VOUT",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.8",
+        "C6.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          64.290254,
+          110.51127
+        ],
+        [
+          108.616941,
+          80.559535
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:9bf0969d:5VOUT:U1.8,C6.2"
+    },
+    "f5407fd8": {
+      "zone_id": "f5407fd8",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U3.2",
+        "AE1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          126.990006,
+          93.849721
+        ],
+        [
+          111.13,
+          87.9025
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:f5407fd8:GND:U3.2,AE1.1"
+    },
+    "b1f59e7f": {
+      "zone_id": "b1f59e7f",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U3.2",
+        "AE1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          126.990006,
+          93.849721
+        ],
+        [
+          111.13,
+          87.9025
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:b1f59e7f:GND:U3.2,AE1.1"
+    },
+    "d2542b25": {
+      "zone_id": "d2542b25",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U3.2",
+        "AE1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          126.990006,
+          93.849721
+        ],
+        [
+          111.13,
+          87.9025
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:d2542b25:GND:U3.2,AE1.1"
+    },
+    "32c7958b": {
+      "zone_id": "32c7958b",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "AE1.1",
+        "C9.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          111.13,
+          87.9025
+        ],
+        [
+          108.616941,
+          88.581961
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:32c7958b:GND:AE1.1,C9.2"
+    },
+    "871b4f87": {
+      "zone_id": "871b4f87",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "C9.2",
+        "AE1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          108.616941,
+          88.581961
+        ],
+        [
+          111.13,
+          87.9025
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:871b4f87:GND:C9.2,AE1.1"
+    },
+    "d9dee802": {
+      "zone_id": "d9dee802",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "C8.2",
+        "C9.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          108.616941,
+          85.907819
+        ],
+        [
+          108.616941,
+          88.581961
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:d9dee802:GND:C8.2,C9.2"
+    },
+    "b6f8d3a4": {
+      "zone_id": "b6f8d3a4",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "C2.2",
+        "GND1.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          121.679746,
+          77.002438
+        ],
+        [
+          126.945,
+          73.725
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:b6f8d3a4:GND:C2.2,GND1.1"
+    },
+    "5d406d33": {
+      "zone_id": "5d406d33",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "C4.1",
+        "C3.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          107.216891,
+          77.885393
+        ],
+        [
+          107.216891,
+          75.211251
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:5d406d33:GND:C4.1,C3.1"
+    },
+    "33be88a7": {
+      "zone_id": "33be88a7",
+      "net_name": "GND",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "C6.1",
+        "C4.1"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          107.216891,
+          80.559535
+        ],
+        [
+          107.216891,
+          77.885393
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:33be88a7:GND:C6.1,C4.1"
+    },
+    "5cbed2dc": {
+      "zone_id": "5cbed2dc",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.24",
+        "U2.3"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "45deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.2,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          59.290254,
+          108.509746
+        ],
+        [
+          56.2176,
+          108.5097
+        ],
+        [
+          55.3102,
+          107.6023
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [
+        [
+          54.4602,
+          107.6023
+        ],
+        [
+          54.5741,
+          107.1773
+        ],
+        [
+          54.8852,
+          106.8662
+        ],
+        [
+          55.3102,
+          106.7523
+        ],
+        [
+          55.7352,
+          106.8662
+        ],
+        [
+          59.7153,
+          108.3197
+        ],
+        [
+          59.7903,
+          108.3482
+        ],
+        [
+          59.7903,
+          108.6713
+        ],
+        [
+          59.7153,
+          108.6998
+        ],
+        [
+          58.8653,
+          108.6998
+        ],
+        [
+          55.3102,
+          108.4523
+        ],
+        [
+          54.8852,
+          108.3385
+        ],
+        [
+          54.5741,
+          108.0273
+        ]
+      ],
+      "zone_name": "TZ:5cbed2dc:A-:U1.24,U2.3"
+    },
+    "6496122d": {
+      "zone_id": "6496122d",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.3",
+        "U1.24"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.05,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          107.602345
+        ],
+        [
+          59.290254,
+          108.509746
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:6496122d:A-:U2.3,U1.24"
+    },
+    "7d708b63": {
+      "zone_id": "7d708b63",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.24",
+        "U2.3"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "45deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          59.290254,
+          108.509746
+        ],
+        [
+          56.2176,
+          108.5097
+        ],
+        [
+          55.3102,
+          107.6023
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:7d708b63:A-:U1.24,U2.3"
+    },
+    "0dfe8984": {
+      "zone_id": "0dfe8984",
+      "net_name": "B+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.2",
+        "U1.26"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          110.142351
+        ],
+        [
+          59.290254,
+          109.510508
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:0dfe8984:B+:U2.2,U1.26"
+    },
+    "f269b881": {
+      "zone_id": "f269b881",
+      "net_name": "B+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.2",
+        "U1.26"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "direct",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          110.142351
+        ],
+        [
+          59.290254,
+          109.510508
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:f269b881:B+:U2.2,U1.26"
+    },
+    "dde985f1": {
+      "zone_id": "dde985f1",
+      "net_name": "A-",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U1.24",
+        "U2.3"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "90deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          59.290254,
+          108.509746
+        ],
+        [
+          55.3102,
+          108.5097
+        ],
+        [
+          55.3102,
+          107.6023
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:dde985f1:A-:U1.24,U2.3"
+    },
+    "325724eb": {
+      "zone_id": "325724eb",
+      "net_name": "B+",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U2.2",
+        "U1.26"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "45deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          55.31019,
+          110.142351
+        ],
+        [
+          58.6584,
+          110.1424
+        ],
+        [
+          59.2903,
+          109.5105
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:325724eb:B+:U2.2,U1.26"
+    },
+    "185d20de": {
+      "zone_id": "185d20de",
+      "net_name": "ANT",
+      "layer_name": "F.Cu",
+      "pin_ids": [
+        "U4.5",
+        "AE1.2"
+      ],
+      "shape_mode": "tapered",
+      "routing_style": "45deg",
+      "width_mm": 2.5,
+      "pad_collar_mm": 0.0,
+      "clearance_mm": 0.0,
+      "min_thickness_mm": 0.25,
+      "priority": 2,
+      "pad_connection": "solid",
+      "waypoints_mm": [
+        [
+          72.269974,
+          108.669772
+        ],
+        [
+          72.27,
+          113.84
+        ],
+        [
+          71.99,
+          114.12
+        ]
+      ],
+      "exclude_points_mm": [],
+      "avoid_obstacles": true,
+      "block_tracks": true,
+      "custom_polygon_mm": [],
+      "zone_name": "TZ:185d20de:ANT:U4.5,AE1.2"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# KiCad lock, backup, and cache files
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+
+# Local history
+.history/
